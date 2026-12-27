@@ -82,7 +82,7 @@ export function FinanceBriefing({ userId }: { userId: string }) {
         <div style={{display:"flex",gap:8,alignItems:"center"}}><label style={muted}>Briefing date <select className="life-input" value={selected} onChange={e=>setSelected(e.target.value)}>{rows.map(r=><option key={r.briefing_date} value={r.briefing_date}>{r.briefing_date}</option>)}</select></label><button className="btn-ghost" onClick={()=>setRefresh(n=>n+1)}>Reload</button></div>
       </div>
       <p style={muted}>{b.coverage}</p>
-      <h3 style={{marginTop:18}}>Today's three priorities</h3>
+      <h3 style={{marginTop:18}}>Today&apos;s three priorities</h3>
       <ol style={{paddingLeft:22,display:"grid",gap:9,marginTop:8}}>{b.actions.map((action,i)=><li key={i}>{action}</li>)}</ol>
     </section>
     <div style={{...grid,marginBottom:14}}>
