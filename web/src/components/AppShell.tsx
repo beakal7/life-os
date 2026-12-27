@@ -14,6 +14,7 @@ import { TAB_CONFIG, type TabId } from "@/types";
 import { TodayTab }   from "@/components/tabs/TodayTab";
 import { FitnessTab } from "@/components/tabs/FitnessTab";
 import { FinanceTab } from "@/components/tabs/FinanceTab";
+import { FinanceBriefing } from "@/components/tabs/FinanceBriefing";
 import {
   FaithTab, CareerTab, HabitsTab, GoalsTab,
 } from "@/components/tabs/OtherTabs";
@@ -128,7 +129,7 @@ export function AppShell({ session }: { session: Session }) {
           aria-label="Main navigation"
           style={{ display: "flex", alignItems: "center", gap: 4, overflow: "auto", flex: 1, scrollbarWidth: "thin" }}
         >
-          {TAB_CONFIG.filter((tab) => tab.id !== "finance").map((tab) => (
+          {TAB_CONFIG.map((tab) => (
             <button
               key={tab.id}
               onClick={() => navigate(tab.id)}
@@ -269,6 +270,9 @@ export function AppShell({ session }: { session: Session }) {
         )}
 
         {activeTab === "finance" && (
+          <>
+          <FinanceBriefing userId={session.user.id} />
+          <details className="card"><summary>Manual expense and stock tracking</summary>
           <FinanceTab
             data={data}
             onAddItem={(key, item) => addItem(key as "stocks" | "budget", item)}
@@ -276,6 +280,8 @@ export function AppShell({ session }: { session: Session }) {
             onUpdateStockPrice={updateStockPrice}
             onToast={showToast}
           />
+          </details>
+          </>
         )}
 
         {activeTab === "faith" && (
