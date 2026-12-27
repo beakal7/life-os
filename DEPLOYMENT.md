@@ -50,3 +50,7 @@ Apply the `daily_checkins` migration before deploying the simplified home. This 
 ## Knowledge, small wins and achievements
 
 Apply the `knowledge_and_small_wins` migration before deploying. It adds dated study/review, learning notes, a specific daily small action, and that action’s completion flag to the existing owner-protected check-ins. Course progress remains in the private profile. Achievements are derived from actual logs rather than stored points: partial days, three-day rhythm, seven cumulative active days, accumulated reps, dated study, course completion, and returning after a gap. Future-dated logs are excluded. Earlier progress survives missed days; correcting logs also corrects the derived badges. The activity strip covers the last 14 days and does not imply measured percentage improvement.
+
+## Private daily financial briefing
+
+Apply the private_finance_briefings migration before deployment. The Finance tab reads an authenticated user's daily summary from the owner-only finance_briefings table; anonymous access and client writes are denied. A separately authorized daily job writes only normalized summary metrics, with dates, data-coverage notes and goals, not raw bank data, credentials, transaction identifiers or personal conversation logs. Never seed actual financial information in this repository. Missing fields must be represented as null, not zero. The amortization calculator is a hypothetical fixed-payment comparison, not an instruction to transfer money. The existing manual finance tools remain in a collapsible section.
