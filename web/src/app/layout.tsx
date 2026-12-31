@@ -2,13 +2,13 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Life OS — Personal Command Center",
-  description: "Life OS — your personal command center",
+  title: "Life OS — Money & Calendar",
+  description: "Life OS — your money and calendar",
   manifest: "/manifest.webmanifest",
 };
 
 export const viewport: Viewport = {
-  themeColor: "#100b18",
+  themeColor: "#101713",
   width: "device-width",
   initialScale: 1,
 };

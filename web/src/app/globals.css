@@ -380,3 +380,63 @@ input[type="checkbox"] {
 .calendar-setup{border-top:1px solid #3a2a46;margin-top:15px;padding-top:13px;font-size:12px;}.calendar-setup>summary{color:#d2b9e3;cursor:pointer;}.calendar-setup ol{padding-left:20px;line-height:1.7;color:#baabca;}.calendar-setup li{padding:5px 0;}.calendar-setup code{display:block;font-size:11px;overflow-wrap:anywhere;color:#e4c7f8;margin-top:6px;}.calendar-setup label{display:flex;flex-direction:column;gap:8px;margin:12px 0;}.calendar-setup input{font-size:12px;width:100%;}
 @media(max-width:1000px){.growth-board .daily-row{flex-wrap:wrap;}.growth-board .daily-entry{margin-left:28px;}.growth-board .daily-row>.daily-meta{margin-left:28px;}.badge-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
 @media(max-width:720px){.growth-main{grid-template-columns:minmax(0,1fr);}.small-win-entry{flex-basis:100%;}.momentum-history{gap:4px;}.activity-cell{height:20px;}.badge-grid{grid-template-columns:minmax(0,1fr);}.momentum-caption{flex-wrap:wrap;}.growth-board .daily-row{flex-wrap:nowrap;}.growth-board .daily-entry{margin-left:0;}.growth-board .daily-row>.daily-meta{display:none;}.growth-board .daily-row label small{max-width:155px;}.growth-board .daily-entry input{width:65px;}.growth-board .daily-row{gap:7px;}.growth-board .daily-entry>span{display:none;}}
+
+/* Life OS 2027 — two focused, mobile-first views. */
+.simple-os { min-height:100vh; background:#101713; color:#f1f4ee; font-size:15px; }
+.simple-header { max-width:1060px; margin:auto; display:flex; align-items:center; justify-content:space-between; gap:16px; padding:18px clamp(16px,4vw,36px); border-bottom:1px solid #283831; }
+.simple-brand { font-size:22px; font-weight:750; letter-spacing:-1px; white-space:nowrap; }
+.simple-brand span { font-size:12px; color:#a5b5a9; font-weight:500; letter-spacing:0; }
+.simple-header nav { display:flex; gap:4px; background:#1b2821; padding:4px; border-radius:12px; }
+.simple-header nav button { border:none; background:none; color:#a8b8ab; border-radius:8px; padding:9px 18px; font-weight:650; }
+.simple-header nav button[aria-current] { color:#eff7ec; background:#345340; }
+.simple-main { max-width:880px; margin:auto; padding:30px clamp(16px,4vw,32px) 60px; display:grid; gap:16px; }
+.simple-title { display:flex; justify-content:space-between; gap:12px; align-items:center; margin:4px 0 10px; }
+.simple-os h1 { font-size:clamp(26px,5vw,38px); font-weight:750; letter-spacing:-1.4px; line-height:1.15; margin:5px 0 7px; }
+.simple-os h2 { font-size:clamp(26px,5vw,38px); font-weight:720; letter-spacing:-1.5px; line-height:1.1; margin:8px 0 5px; }
+.simple-os p { color:#a9b8ad; line-height:1.5; }
+.simple-os .simple-eyebrow { color:#9abf9e; font-size:11px; font-weight:700; letter-spacing:1.5px; }
+.simple-updated { color:#9aab9f; font-size:12px; text-align:right; white-space:nowrap; }
+.simple-card { border:1px solid #2d4034; border-radius:20px; background:#18241c; padding:clamp(16px,3vw,24px); min-width:0; box-shadow:0 10px 30px #0002; }
+.saving-card { background:linear-gradient(145deg,#233c29,#19281e 60%); }
+.simple-row { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+.simple-button, .calendar-arrows button { border:1px solid #476450; background:#223729; color:#e4ede1; padding:9px 13px; border-radius:9px; font-weight:650; font-size:13px; min-height:42px; }
+.simple-button.solid { background:#b7daa5; color:#17291b; border-color:#b7daa5; }
+.simple-button:disabled,.calendar-arrows button:disabled { opacity:.45; cursor:default; }
+.simple-link { border:0; background:none; color:#a7c7a7; font-size:13px; padding:8px 3px; text-decoration:underline; text-underline-offset:4px; }
+.simple-progress { height:9px; background:#101913; border-radius:99px; overflow:hidden; margin:20px 0; }
+.simple-progress span { display:block; height:100%; background:#a4d58e; border-radius:99px; transition:width .2s; }
+.simple-stats { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin:16px 0 4px; }
+.simple-stats.two {grid-template-columns:repeat(2,minmax(0,1fr)); border-top:1px solid #34453a; padding-top:16px;}
+.simple-stats label,.simple-balance label { display:block; color:#afbcaf; font-size:12px; margin-bottom:6px; }
+.simple-stats strong,.simple-balance strong { display:block; font-weight:700; font-size:clamp(17px,3vw,24px); overflow-wrap:anywhere; }
+.simple-os .simple-hint { font-size:12px; margin-top:10px; color:#a6b5a9; }
+.simple-tag { background:#263c2d; border:1px solid #43604a; color:#bbd6b6; padding:8px 12px; border-radius:99px; font-size:13px; }
+.simple-details { border-top:1px solid #324437; padding-top:12px; margin-top:16px; }
+.simple-details summary { cursor:pointer; color:#d3e2d2; font-size:14px; font-weight:650; }
+.simple-details p { margin:8px 0; font-size:12px; }
+.simple-details a { color:#c5ddb8; font-size:13px; text-decoration:underline; }
+.simple-debt-list > div { border-bottom:1px solid #34453a; padding:12px 0; }
+.simple-debt-list span { float:right; color:#bdd2b9; }
+.simple-debt-list p { clear:both; }
+.simple-balance { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; } .simple-balance details{grid-column:1/-1;margin-top:0;}
+.simple-form {display:grid; gap:12px; margin-top:20px; border-top:1px solid #425c45; padding-top:16px;}
+.simple-form label {display:grid;gap:5px;color:#c5d4c3;font-size:13px;}
+.simple-form input {background:#101b14;color:#f1f4ee;border:1px solid #46614b;border-radius:9px;padding:12px;width:100%;font-size:16px;}
+.simple-goal-grid {display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.simple-goal-grid .simple-progress {margin:14px 0;} .simple-denom {font-size:14px;color:#acbcaf;letter-spacing:0;font-weight:500;}
+.calendar-card h2,.simple-card:has(.faith-action) h2 {font-size:24px;letter-spacing:-.7px;}
+.calendar-arrows {display:flex;gap:8px;} .calendar-arrows button{font-size:22px;padding:2px 15px;}
+.calendar-grid {display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:18px 0 12px;}
+.calendar-weekday {font-size:11px;color:#b2c0b1;text-align:center;padding:4px 0;}
+.calendar-day {position:relative;min-height:50px;border:1px solid #33483a;background:#1c2b21;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;font-size:14px;padding:6px 0;}
+.calendar-day.today {border-color:#97b48c;}
+.calendar-day.selected {outline:2px solid #c0dfa9;outline-offset:1px;}
+.calendar-day.complete {background:#33563a;color:#e1f6d7;}
+.day-dot {width:6px;height:6px;border-radius:50%;background:#506854;} .day-dot.filled{background:#c0e4a7;} .day-dot.partial{background:#e4c27b;}
+.mahlet-dot {position:absolute;right:6px;top:6px;width:7px;height:7px;transform:rotate(45deg);border:1px solid #e4c27b;} .mahlet-dot.attended{background:#e4c27b;}
+.simple-os .calendar-legend {display:flex;flex-wrap:wrap;gap:12px;font-size:11px;color:#b6c9b7;}
+.calendar-legend span:nth-child(2),.calendar-legend span:nth-child(3){color:#e6c481;}
+.faith-action {display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 0;border-bottom:1px solid #324437;flex-wrap:wrap;}
+.faith-action:last-child{border-bottom:0;padding-bottom:0;} .faith-action p{font-size:12px;margin-top:4px;} .faith-count{display:flex;gap:6px;align-items:center;flex-wrap:wrap;}
+.simple-os button:focus-visible,.simple-os input:focus-visible,.simple-os summary:focus-visible {outline:2px solid #c0dfa9;outline-offset:3px;}
+@media(max-width:520px){.simple-header{gap:8px;padding:14px 12px;flex-wrap:wrap}.simple-brand{font-size:19px}.simple-header nav button{padding:8px 12px}.simple-brand span{display:none}.simple-main{padding-top:22px}.simple-title{align-items:flex-start}.simple-updated{white-space:normal;max-width:100px}.simple-stats{gap:9px}.calendar-grid{gap:4px}.calendar-day{min-height:43px;border-radius:7px}.simple-goal-grid{gap:8px}.simple-goal-grid .simple-card{padding:12px}.simple-goal-grid .simple-denom{font-size:11px}.simple-goal-grid h2{font-size:28px}}

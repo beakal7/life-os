@@ -54,3 +54,7 @@ Apply the `knowledge_and_small_wins` migration before deploying. It adds dated s
 ## Private daily financial briefing
 
 Apply the private_finance_briefings migration before deployment. The Finance tab reads an authenticated user's daily summary from the owner-only finance_briefings table; anonymous access and client writes are denied. A separately authorized daily job writes only normalized summary metrics, with dates, data-coverage notes and goals, not raw bank data, credentials, transaction identifiers or personal conversation logs. Never seed actual financial information in this repository. Missing fields must be represented as null, not zero. The amortization calculator is a hypothetical fixed-payment comparison, not an instruction to transfer money. The existing manual finance tools remain in a collapsible section.
+
+## Money + Calendar redesign
+
+The home route has just two views. Apply the `simple_money_calendar` migration before deploying. Existing data and the finance briefings table are preserved. The savings plan stores a manually confirmed earmarked amount, not an assumed brokerage or bank balance. The read-only finance sync may include optional `loanPayments` entries (date, amount, posted/pending; no raw identifiers). The calendar tracks January 1 to December 31, 2027; only completed 30-Psalm days and months with attended Mahlet count, never future completions or planned attendance. Sign in and verify the two views, goal editing and reload persistence, calendar entries, and sign-out. The owner-only policies protect both new tables.
